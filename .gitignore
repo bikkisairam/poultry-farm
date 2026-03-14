@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+backend/instance/
+backend/*.db
+node_modules/
+frontend/dist/
+frontend/node_modules/
+.DS_Store
+*.log
